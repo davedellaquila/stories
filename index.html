@@ -10,6 +10,9 @@
     --ink:#221c14; --paper:#f7f1e3; --paper2:#efe6d0; --accent:#8a5a2b; --muted:#6f6250;
     --card:#fffdf7; --line:#d8cbae;
   }
+  @media (prefers-color-scheme: dark){
+    :root{ color-scheme:dark; --ink:#ece4d4; --paper:#16120d; --paper2:#1e1811; --accent:#d9a441; --muted:#a89a83; --card:#201913; --line:#3a2f24; } .story .dek, .upcoming .up-note{color:#d8cdb8;}
+  }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{background:var(--paper); color:var(--ink); font-family:Georgia,'Times New Roman',serif; line-height:1.55;}
   .wrap{max-width:860px; margin:0 auto; padding:0 20px 64px;}
