@@ -19,6 +19,7 @@ https://davedellaquila.github.io/stories/
   https://davedellaquila.github.io/stories/outline/
 
 ## Stories
+- **The Mormon Emigrant Trail** (`mormon-emigrant-trail/`) — November 2026. The Mormon Battalion veterans who cut the first wagon road over Carson Pass in the summer of 1848, and the Gold Rush that came pouring up it. Published Nov 29, 2026.
 - **The Snowshoe Thompson Story** (`snowshoe-thompson/`) — November 2026. John "Snowshoe"
   Thompson's twenty winters carrying the mail on skis, Placerville to Genoa, 1856–1876.
   Published Nov 15, 2026.

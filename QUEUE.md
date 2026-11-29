@@ -25,7 +25,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Sunday | Story | Status |
 |---|---|---|
 | Nov 22, 2026 | — (Gazette featured The Snowshoe Thompson Story, already published Nov 15) | — |
-| Nov 29, 2026 | The Mormon Emigrant Trail | READY — converted page stashed at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning so Nov 29 is its first release; to publish, copy the stash back to mormon-emigrant-trail/index.html and do the usual card/outline/README steps) |
+| Nov 29, 2026 | The Mormon Emigrant Trail | PUBLISHED Nov 29, 2026 — page restored from the stash at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning so Nov 29 is its first release; to publish, copy the stash back to mormon-emigrant-trail/index.html and do the usual card/outline/README steps) |
 | Dec 6, 2026 | Sutter's Fort | BUILDING |
 | Dec 13, 2026 | José María Amador | BUILDING |
 | Dec 20, 2026 | Cook's Station | BUILDING |
@@ -45,6 +45,46 @@ water, wine, and the passes series. Full list: outline/index.html (also at
 https://davedellaquila.github.io/stories/outline/).
 
 ## Planned — slot to be set
+- **The Dry Creek Bridge (the Cecil Bridge crossing), Cook Road, Ione** —
+  added at Dave's direction Nov 27, 2026 (he spotted a "That California
+  Feeling" Facebook post about it). Status: PLANNED (not built). Slot: to be
+  set (Feb 28, 2027 onward).
+  - Arc: the privately built wooden Cecil Bridge over Dry Creek → August
+    1895, Amador County's Board of Supervisors advertises for bids → the San
+    Francisco Bridge Company wins with a 126-foot steel truss at $4,375,
+    beating its own cheaper 161-foot steel-and-iron trestle offer at $3,375 →
+    the board accepts the finished bridge in special session Nov 16, 1895,
+    with payment authorized only once the county Bridge Fund could cover it →
+    the bridge as built: a 126-foot pin-connected Pratt through truss
+    carrying Cook Road (federal record HAER CA-172; the Library of Congress
+    calls it the oldest known unmodified metal truss bridge in California
+    erected by the San Francisco Bridge Company, National Register-eligible
+    under Criterion C) → photographed for HAER by Ed Anderson in 1995.
+  - Open question for the research pass: HistoricBridges.org lists the Cook
+    Road bridge as replaced ca. 1995 ("lost") — the 1995 HAER documentation
+    may have been the record made before replacement. Confirm what stands at
+    the crossing today before print; if the truss is gone, the ending is
+    "the bridge they photographed before it came down."
+  - Sources/leads: HAER CA-172 record + the 20 HAER photographs (public
+    domain, Wikimedia Commons / Library of Congress); Amador County Board of
+    Supervisors minutes, Aug–Nov 1895; the "That California Feeling" post
+    (Nov 20, 2026) that surfaced it.
+
+- **Jesús María** — flagged by Dave Nov 27, 2026 as a possible story; checked
+  the same day: NOT previously on the outline or in this queue (its only
+  fleet mention was a Social Media Buddy post about Jesus Maria Road as a
+  motorcycle ride, Nov 25, 2026). Status: PLANNED (not built). Slot: to be
+  set.
+  - Arc (to be firmed up in research): the Calaveras County mining camp on
+    Jesús María Creek, off Jesus Maria Road between Mokelumne Hill and San
+    Andreas — a Gold Rush camp with a notably Mexican and Latin American
+    founding population, named for Jesús María; what remains today is a
+    quiet creek valley, scattered ruins and a cemetery — a "town that
+    vanished" story in the land & water / towns theme.
+  - Sources/leads: Calaveras County archives and historical society;
+    Thompson & West / county histories; the markers database's Calaveras
+    records for the camp and its cemetery; a site visit for photographs.
+
 - **The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips** —
   added at Dave's direction Nov 23, 2026 ("let's plan on doing a story on this
   building"). Status: PLANNED (not built). Slot: **Sun Feb 14, 2027** — Dave
