@@ -19,6 +19,7 @@ https://davedellaquila.github.io/stories/
   https://davedellaquila.github.io/stories/outline/
 
 ## Stories
+- **Sutter's Fort** (`sutters-fort/`) — December 2026. John Sutter's New Helvetia: the adobe empire at the meeting of two rivers that every Sierra crossing aimed for, and the gold found at his own sawmill in Coloma that ruined him and built Sacramento. Published Dec 6, 2026.
 - **The Mormon Emigrant Trail** (`mormon-emigrant-trail/`) — November 2026. The Mormon Battalion veterans who cut the first wagon road over Carson Pass in the summer of 1848, and the Gold Rush that came pouring up it. Published Nov 29, 2026.
 - **The Snowshoe Thompson Story** (`snowshoe-thompson/`) — November 2026. John "Snowshoe"
   Thompson's twenty winters carrying the mail on skis, Placerville to Genoa, 1856–1876.

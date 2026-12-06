@@ -26,7 +26,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 |---|---|---|
 | Nov 22, 2026 | — (Gazette featured The Snowshoe Thompson Story, already published Nov 15) | — |
 | Nov 29, 2026 | The Mormon Emigrant Trail | RELEASED Nov 29, 2026 — page restored from the stash at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning, so Nov 29 is its first release) |
-| Dec 6, 2026 | Sutter's Fort | BUILDING |
+| Dec 6, 2026 | Sutter's Fort | RELEASED Dec 6, 2026 |
 | Dec 13, 2026 | José María Amador | BUILDING |
 | Dec 20, 2026 | Cook's Station | BUILDING |
 | Dec 27, 2026 | Ham's Station | BUILDING |
