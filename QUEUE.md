@@ -28,14 +28,14 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Nov 29, 2026 | The Mormon Emigrant Trail | RELEASED Nov 29, 2026 — page restored from the stash at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning, so Nov 29 is its first release) |
 | Dec 6, 2026 | Sutter's Fort | RELEASED Dec 6, 2026 |
 | Dec 13, 2026 | José María Amador | RELEASED Dec 13, 2026 |
-| Dec 20, 2026 | Cook's Station | BUILDING |
-| Dec 27, 2026 | Ham's Station | BUILDING |
-| Jan 3, 2027 | The Oldest Vines | BUILDING |
-| Jan 10, 2027 | The Great Immigration (Italian & European influx) | BUILDING |
-| Jan 17, 2027 | The Donner Party | BUILDING |
-| Jan 24, 2027 | The Bear Flag Revolt | BUILDING |
-| Jan 31, 2027 | The Mexican-American War in California | BUILDING |
-| Feb 7, 2027 | Kearny's Army of the West | BUILDING |
+| Dec 20, 2026 | Cook's Station | READY (stockpiled at ~/workspace/projects/stories-stockpile/cook-s-station/) |
+| Dec 27, 2026 | Ham's Station | READY (stockpiled at ~/workspace/projects/stories-stockpile/ham-s-station/) |
+| Jan 3, 2027 | The Oldest Vines | READY (stockpiled at ~/workspace/projects/stories-stockpile/oldest-vines/) |
+| Jan 10, 2027 | The Great Immigration (Italian & European influx) | READY (stockpiled at ~/workspace/projects/stories-stockpile/great-immigration/) |
+| Jan 17, 2027 | The Donner Party | READY (stockpiled at ~/workspace/projects/stories-stockpile/donner-party/) |
+| Jan 24, 2027 | The Bear Flag Revolt | READY (stockpiled at ~/workspace/projects/stories-stockpile/bear-flag-revolt/) |
+| Jan 31, 2027 | The Mexican-American War in California | READY (stockpiled at ~/workspace/projects/stories-stockpile/mexican-american-war/) |
+| Feb 7, 2027 | Kearny's Army of the West | READY (stockpiled at ~/workspace/projects/stories-stockpile/kearny-s-army-of-the-west/) |
 | Feb 14, 2027 | The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips | PLANNED |
 | Feb 21, 2027 | Buena Vista Store & Saloon | PLANNED |
 
