@@ -107,8 +107,9 @@ https://davedellaquila.github.io/stories/outline/).
 
 - **Buena Vista Store & Saloon** — added at Dave's direction Nov 23, 2026
   ("let's add a story for the buena vista store and saloon"), the same day he
-  tipped it into the burger guide ("a good burger"). Status: PLANNED (not
-  built). Slot: **Sun Feb 21, 2027**, in order after the Palace story.
+  tipped it into the burger guide ("a good burger"). Status: READY (built
+  Dec 13, 2026; stockpiled at ~/workspace/projects/stories-stockpile/buena-vista-store-saloon/).
+  Slot: **Sun Feb 21, 2027**, in order after the Palace story.
   - Arc: a general store built in 1850 in Lancha Plana → Chinese miners
     discover gold beneath its foundation → the store is moved six miles to
     the Buena Vista crossroads (Buena Vista Rd × Jackson Valley Rd, near
