@@ -37,7 +37,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Jan 31, 2027 | The Mexican-American War in California | READY (stockpiled at ~/workspace/projects/stories-stockpile/mexican-american-war/) |
 | Feb 7, 2027 | Kearny's Army of the West | READY (stockpiled at ~/workspace/projects/stories-stockpile/kearny-s-army-of-the-west/) |
 | Feb 14, 2027 | The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips | PLANNED |
-| Feb 21, 2027 | Buena Vista Store & Saloon | PLANNED |
+| Feb 21, 2027 | Buena Vista Store & Saloon | READY (stockpiled at ~/workspace/projects/stories-stockpile/buena-vista-store-saloon/) |
 
 After these: the rest of the outline, sequenced by theme — the Carson road stories,
 people of the pass, gold, the mines, the First People, immigrants, towns, land &
