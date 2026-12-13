@@ -36,7 +36,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Jan 24, 2027 | The Bear Flag Revolt | READY (stockpiled at ~/workspace/projects/stories-stockpile/bear-flag-revolt/) |
 | Jan 31, 2027 | The Mexican-American War in California | READY (stockpiled at ~/workspace/projects/stories-stockpile/mexican-american-war/) |
 | Feb 7, 2027 | Kearny's Army of the West | READY (stockpiled at ~/workspace/projects/stories-stockpile/kearny-s-army-of-the-west/) |
-| Feb 14, 2027 | The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips | PLANNED |
+| Feb 14, 2027 | The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips | READY (stockpiled at ~/workspace/projects/stories-stockpile/the-palace-at-76-main/) |
 | Feb 21, 2027 | Buena Vista Store & Saloon | READY (stockpiled at ~/workspace/projects/stories-stockpile/buena-vista-store-saloon/) |
 
 After these: the rest of the outline, sequenced by theme — the Carson road stories,
@@ -87,14 +87,16 @@ https://davedellaquila.github.io/stories/outline/).
 
 - **The Palace at 76 Main — the Sutter Creek Palace Hotel & Buffalo Chips** —
   added at Dave's direction Nov 23, 2026 ("let's plan on doing a story on this
-  building"). Status: PLANNED (not built). Slot: **Sun Feb 14, 2027** — Dave
+  building"). Status: READY (built Dec 13, 2026; stockpiled at ~/workspace/projects/stories-stockpile/the-palace-at-76-main/). Slot: **Sun Feb 14, 2027** — Dave
   picked "after Feb 7, in order" on Nov 23, 2026.
   - Arc: 1860s livery stable & store on the site → the 1870s saloon era (saloon
     and bordello; the lot's heritage banner recounts it) → the wooden Palace
     Hotel building of 1896 → the modern café era, lastly Buffalo Chips, a
-    Main Street fixture and a local's pick → the building lost to fire (a local
-    history post dates a landmark-razing fire to October 2024 — UNVERIFIED,
-    confirm before print) → today: a fenced, empty lot on Main Street with
+    Main Street fixture and a local's pick → the building lost to fire (CONFIRMED during the
+    Dec 13, 2026 build: the fire was in the wee hours of October 11, 2024 —
+    Ledger Dispatch letter, Sutter Creek Police notice, and Jackson City
+    Council minutes of Oct 14, 2024; the final tenant was Sutter Greek, and
+    no Fire District incident report was obtainable, cause undetermined) → today: a fenced, empty lot on Main Street with
     heritage banners on the fence telling the site's story.
   - Sources/leads: Dave's Apple Maps Look Around photo of the lot and banners
     (Nov 23, 2026, ~/workspace/user/media_library/image/image-f9e4287f.png —
