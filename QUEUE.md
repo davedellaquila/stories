@@ -27,7 +27,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Nov 22, 2026 | — (Gazette featured The Snowshoe Thompson Story, already published Nov 15) | — |
 | Nov 29, 2026 | The Mormon Emigrant Trail | RELEASED Nov 29, 2026 — page restored from the stash at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning, so Nov 29 is its first release) |
 | Dec 6, 2026 | Sutter's Fort | RELEASED Dec 6, 2026 |
-| Dec 13, 2026 | José María Amador | BUILDING |
+| Dec 13, 2026 | José María Amador | RELEASED Dec 13, 2026 |
 | Dec 20, 2026 | Cook's Station | BUILDING |
 | Dec 27, 2026 | Ham's Station | BUILDING |
 | Jan 3, 2027 | The Oldest Vines | BUILDING |
@@ -125,3 +125,20 @@ https://davedellaquila.github.io/stories/outline/).
     close-up photo trip would firm up the wording); Lancha Plana history
     for the move; Ledger Dispatch archives for the chili cook-off years;
     the Gomez family, named on the plaque as current owners.
+
+- **Plasse's Resort** — added at Dave's direction Dec 6, 2026 ("let's add
+  the resort to the list of stories to write about"). Status: PLANNED (not
+  built). Slot: to be set — a natural fit in the Carson road sequence,
+  after the Cook's Station (Dec 20) and Ham's Station (Dec 27) stories.
+  - Arc: French immigrant Ramon Pierre Plasse settles at the south end of
+    Silver Lake in 1853, on the Carson Emigrant Trail → his homestead
+    becomes a way station and then a resort serving the pass traffic →
+    recognized as one of the oldest campgrounds in the United States →
+    still operating today, seasonally (early June to mid-September):
+    camping and RV sites, equestrian sites, a general store, the Thunder
+    Mountain Restaurant, and boat rentals on Silver Lake at ~7,200 ft.
+  - Sources/leads: carsonpass.com's Silver Lake page (Plasse history and
+    dates); the resort's own site (plassesresort.com) and its history
+    material; Amador County histories for the Plasse homestead and the
+    emigrant-trail years; a summer site visit for photographs (the resort
+    is closed in winter).
