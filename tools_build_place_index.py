@@ -79,5 +79,24 @@ def main():
     for s in stories:
         print(f"{s['status']:10s} {s['story_slug']:28s} {len(s['places'])} places: {[p['slug'] for p in s['places']]}")
 
+    # Place-keyed derivative for Events Buddy's Places detail view
+    # (story-places.json): PUBLISHED stories only, keyed by place slug.
+    # Dual-attach: Ham's Station has two DB records for one place (the
+    # operating cafe and the historic marker); a mention of Ham's Station
+    # attaches to both.
+    DUAL = {"hams-station-cafe": ["hams-station-cafe", "hams-station"]}
+    by_place = {}
+    for s in stories:
+        if s["status"] != "published":
+            continue
+        entry = {"title": s["title"], "url": s["url"], "date": s["date"]}
+        for p in s["places"]:
+            for slug in DUAL.get(p["slug"], [p["slug"]]):
+                by_place.setdefault(slug, []).append(entry)
+    derivative = {"generated": "2026-12-15", "places": by_place}
+    (REPO / "story-places.json").write_text(
+        json.dumps(derivative, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("story-places.json:", {k: len(v) for k, v in sorted(by_place.items())})
+
 if __name__ == "__main__":
     main()
