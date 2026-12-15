@@ -1,0 +1,213 @@
+{
+ "version": 1,
+ "updated": "2026-12-15",
+ "note": "One entry per story; 'places' lists the Places records the story links to (first substantive mention, linked on the story page). Only status=published stories should be surfaced on place detail pages.",
+ "stories": [
+  {
+   "story_slug": "kit-carson",
+   "title": "The Kit Carson Story",
+   "url": "https://stories.fiddletowngazette.com/kit-carson/",
+   "status": "published",
+   "date": "2026-11-15",
+   "places": [
+    {
+     "slug": "cooks-station",
+     "name": "Cook's Station",
+     "url": "https://places.fiddletowngazette.com/?place=cooks-station#/place/cooks-station"
+    },
+    {
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    },
+    {
+     "slug": "silver-lake",
+     "name": "Silver Lake",
+     "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
+    },
+    {
+     "slug": "hams-station-cafe",
+     "name": "Ham's Station",
+     "url": "https://places.fiddletowngazette.com/?place=hams-station-cafe#/place/hams-station-cafe"
+    }
+   ]
+  },
+  {
+   "story_slug": "snowshoe-thompson",
+   "title": "The Snowshoe Thompson Story",
+   "url": "https://stories.fiddletowngazette.com/snowshoe-thompson/",
+   "status": "published",
+   "date": "2026-11-15",
+   "places": [
+    {
+     "slug": "lake-tahoe",
+     "name": "Lake Tahoe",
+     "url": "https://places.fiddletowngazette.com/?place=lake-tahoe#/place/lake-tahoe"
+    },
+    {
+     "slug": "donner-pass-who-passed-this-way",
+     "name": "Donner Pass",
+     "url": "https://places.fiddletowngazette.com/?place=donner-pass-who-passed-this-way#/place/donner-pass-who-passed-this-way"
+    }
+   ]
+  },
+  {
+   "story_slug": "mormon-emigrant-trail",
+   "title": "The Mormon Emigrant Trail",
+   "url": "https://stories.fiddletowngazette.com/mormon-emigrant-trail/",
+   "status": "published",
+   "date": "2026-11-29",
+   "places": [
+    {
+     "slug": "silver-lake",
+     "name": "Silver Lake",
+     "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
+    },
+    {
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    },
+    {
+     "slug": "tragedy-spring",
+     "name": "Tragedy Spring",
+     "url": "https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring"
+    },
+    {
+     "slug": "the-mormon-emigrant-trail",
+     "name": "Mormon Emigrant Trail",
+     "url": "https://places.fiddletowngazette.com/?place=the-mormon-emigrant-trail#/place/the-mormon-emigrant-trail"
+    },
+    {
+     "slug": "marshall-gold-discovery-state-historic-park",
+     "name": "Marshall Gold Discovery SHP",
+     "url": "https://places.fiddletowngazette.com/?place=marshall-gold-discovery-state-historic-park#/place/marshall-gold-discovery-state-historic-park"
+    }
+   ]
+  },
+  {
+   "story_slug": "sutters-fort",
+   "title": "Sutter's Fort",
+   "url": "https://stories.fiddletowngazette.com/sutters-fort/",
+   "status": "published",
+   "date": "2026-12-06",
+   "places": [
+    {
+     "slug": "marshall-gold-discovery-state-historic-park",
+     "name": "Marshall Gold Discovery State Historic Park",
+     "url": "https://places.fiddletowngazette.com/?place=marshall-gold-discovery-state-historic-park#/place/marshall-gold-discovery-state-historic-park"
+    }
+   ]
+  },
+  {
+   "story_slug": "jose-maria-amador",
+   "title": "José María Amador: The Man Whose Name Became a County",
+   "url": "https://stories.fiddletowngazette.com/jose-maria-amador/",
+   "status": "published",
+   "date": "2026-12-13",
+   "places": [
+    {
+     "slug": "keystone-mine",
+     "name": "Keystone Mine",
+     "url": "https://places.fiddletowngazette.com/?place=keystone-mine#/place/keystone-mine"
+    },
+    {
+     "slug": "knight-foundry",
+     "name": "Knight Foundry",
+     "url": "https://places.fiddletowngazette.com/?place=knight-foundry#/place/knight-foundry"
+    }
+   ]
+  },
+  {
+   "story_slug": "cook-s-station",
+   "title": "Cook's Station",
+   "url": "https://stories.fiddletowngazette.com/cook-s-station/",
+   "status": "stockpiled",
+   "date": "2026-12-20",
+   "places": []
+  },
+  {
+   "story_slug": "ham-s-station",
+   "title": "Ham's Station: The Green House at 6,000 Feet",
+   "url": "https://stories.fiddletowngazette.com/ham-s-station/",
+   "status": "stockpiled",
+   "date": "2026-12-27",
+   "places": []
+  },
+  {
+   "story_slug": "oldest-vines",
+   "title": "The Oldest Vines",
+   "url": "https://stories.fiddletowngazette.com/oldest-vines/",
+   "status": "stockpiled",
+   "date": "2027-01-03",
+   "places": []
+  },
+  {
+   "story_slug": "great-immigration",
+   "title": "The Great Immigration",
+   "url": "https://stories.fiddletowngazette.com/great-immigration/",
+   "status": "stockpiled",
+   "date": "2027-01-10",
+   "places": []
+  },
+  {
+   "story_slug": "donner-party",
+   "title": "The Donner Party",
+   "url": "https://stories.fiddletowngazette.com/donner-party/",
+   "status": "stockpiled",
+   "date": "2027-01-17",
+   "places": []
+  },
+  {
+   "story_slug": "bear-flag-revolt",
+   "title": "The Bear Flag Revolt",
+   "url": "https://stories.fiddletowngazette.com/bear-flag-revolt/",
+   "status": "stockpiled",
+   "date": "2027-01-24",
+   "places": []
+  },
+  {
+   "story_slug": "mexican-american-war",
+   "title": "The Mexican-American War",
+   "url": "https://stories.fiddletowngazette.com/mexican-american-war/",
+   "status": "stockpiled",
+   "date": "2027-01-31",
+   "places": []
+  },
+  {
+   "story_slug": "kearny-s-army-of-the-west",
+   "title": "Kearny's Army of the West",
+   "url": "https://stories.fiddletowngazette.com/kearny-s-army-of-the-west/",
+   "status": "stockpiled",
+   "date": "2027-02-07",
+   "places": []
+  },
+  {
+   "story_slug": "the-palace-at-76-main",
+   "title": "The Palace at 76 Main",
+   "url": "https://stories.fiddletowngazette.com/the-palace-at-76-main/",
+   "status": "stockpiled",
+   "date": "2027-02-14",
+   "places": []
+  },
+  {
+   "story_slug": "buena-vista-store-saloon",
+   "title": "Buena Vista Store & Saloon",
+   "url": "https://stories.fiddletowngazette.com/buena-vista-store-saloon/",
+   "status": "stockpiled",
+   "date": "2027-02-21",
+   "places": [
+    {
+     "slug": "lancha-plana",
+     "name": "Lancha Plana",
+     "url": "https://places.fiddletowngazette.com/?place=lancha-plana#/place/lancha-plana"
+    },
+    {
+     "slug": "buena-vista-store",
+     "name": "Buena Vista Store & Saloon",
+     "url": "https://places.fiddletowngazette.com/?place=buena-vista-store#/place/buena-vista-store"
+    }
+   ]
+  }
+ ]
+}
