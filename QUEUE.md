@@ -10,6 +10,16 @@ Fiddletown Gazette.
 2. Publish it: its folder goes live in this repo, a card is added at the top of
    `index.html`, its outline entry flips to Published with a "Read it" link, and
    README.md's story list gains it. Commit + push, then verify the served copy.
+2b. PLACE LINKS (Dave's feature, Dec 15, 2026): before the story goes live, scan
+   its text for places that have records in the Places database (locations table)
+   and link the first substantive mention of each to its Places detail page
+   (https://places.fiddletowngazette.com/?place=<slug>#/place/<slug>) with
+   tools_link_places.py — distinctive named places only (sites, businesses,
+   landmarks, natural features), never bare town names or people, one link per
+   place per story. Then flip the story's status in tools_build_place_index.py's
+   SCHEDULE, rerun it, and commit story-place-index.json with the release: the
+   index feeds the Stories section Events Buddy renders on each place's detail
+   page (published stories only).
 3. Send the Fiddletown Gazette desk the story's URL to feature as Sunday's weekend read.
 4. Mark it RELEASED with the date, and report to Dave in the main chat — including
    how many READY stories remain in the stockpile. If none are READY, publish nothing
