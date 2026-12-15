@@ -11,14 +11,24 @@
    "date": "2026-11-15",
    "places": [
     {
+     "slug": "fiddletown",
+     "name": "Fiddletown",
+     "url": "https://places.fiddletowngazette.com/?place=fiddletown#/place/fiddletown"
+    },
+    {
      "slug": "cooks-station",
      "name": "Cook's Station",
      "url": "https://places.fiddletowngazette.com/?place=cooks-station#/place/cooks-station"
     },
     {
-     "slug": "caples-lake",
-     "name": "Caples Lake",
-     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+     "slug": "hams-station-cafe",
+     "name": "Ham's Station",
+     "url": "https://places.fiddletowngazette.com/?place=hams-station-cafe#/place/hams-station-cafe"
+    },
+    {
+     "slug": "kirkwood-inn-and-saloon",
+     "name": "Kirkwood",
+     "url": "https://places.fiddletowngazette.com/?place=kirkwood-inn-and-saloon#/place/kirkwood-inn-and-saloon"
     },
     {
      "slug": "silver-lake",
@@ -26,9 +36,29 @@
      "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
     },
     {
-     "slug": "hams-station-cafe",
-     "name": "Ham's Station",
-     "url": "https://places.fiddletowngazette.com/?place=hams-station-cafe#/place/hams-station-cafe"
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    },
+    {
+     "slug": "lake-tahoe",
+     "name": "Lake Tahoe",
+     "url": "https://places.fiddletowngazette.com/?place=lake-tahoe#/place/lake-tahoe"
+    },
+    {
+     "slug": "coloma",
+     "name": "Coloma",
+     "url": "https://places.fiddletowngazette.com/?place=coloma#/place/coloma"
+    },
+    {
+     "slug": "truckee-jewel-of-the-eastern-sierra",
+     "name": "Truckee",
+     "url": "https://places.fiddletowngazette.com/?place=truckee-jewel-of-the-eastern-sierra#/place/truckee-jewel-of-the-eastern-sierra"
+    },
+    {
+     "slug": "the-mormon-emigrant-trail",
+     "name": "Mormon Emigrant Trail",
+     "url": "https://places.fiddletowngazette.com/?place=the-mormon-emigrant-trail#/place/the-mormon-emigrant-trail"
     }
    ]
   },
@@ -40,6 +70,16 @@
    "date": "2026-11-15",
    "places": [
     {
+     "slug": "placerville",
+     "name": "Placerville",
+     "url": "https://places.fiddletowngazette.com/?place=placerville#/place/placerville"
+    },
+    {
+     "slug": "murphys",
+     "name": "Murphys",
+     "url": "https://places.fiddletowngazette.com/?place=murphys#/place/murphys"
+    },
+    {
      "slug": "lake-tahoe",
      "name": "Lake Tahoe",
      "url": "https://places.fiddletowngazette.com/?place=lake-tahoe#/place/lake-tahoe"
@@ -48,6 +88,11 @@
      "slug": "donner-pass-who-passed-this-way",
      "name": "Donner Pass",
      "url": "https://places.fiddletowngazette.com/?place=donner-pass-who-passed-this-way#/place/donner-pass-who-passed-this-way"
+    },
+    {
+     "slug": "fiddletown",
+     "name": "Fiddletown",
+     "url": "https://places.fiddletowngazette.com/?place=fiddletown#/place/fiddletown"
     }
    ]
   },
@@ -59,6 +104,11 @@
    "date": "2026-11-29",
    "places": [
     {
+     "slug": "the-mormon-emigrant-trail",
+     "name": "Mormon Emigrant Trail",
+     "url": "https://places.fiddletowngazette.com/?place=the-mormon-emigrant-trail#/place/the-mormon-emigrant-trail"
+    },
+    {
      "slug": "silver-lake",
      "name": "Silver Lake",
      "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
@@ -69,18 +119,33 @@
      "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
     },
     {
+     "slug": "fiddletown",
+     "name": "Fiddletown",
+     "url": "https://places.fiddletowngazette.com/?place=fiddletown#/place/fiddletown"
+    },
+    {
+     "slug": "coloma",
+     "name": "Coloma",
+     "url": "https://places.fiddletowngazette.com/?place=coloma#/place/coloma"
+    },
+    {
+     "slug": "placerville",
+     "name": "Placerville",
+     "url": "https://places.fiddletowngazette.com/?place=placerville#/place/placerville"
+    },
+    {
+     "slug": "donner-pass-who-passed-this-way",
+     "name": "Donner Pass",
+     "url": "https://places.fiddletowngazette.com/?place=donner-pass-who-passed-this-way#/place/donner-pass-who-passed-this-way"
+    },
+    {
      "slug": "tragedy-spring",
      "name": "Tragedy Spring",
      "url": "https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring"
     },
     {
-     "slug": "the-mormon-emigrant-trail",
-     "name": "Mormon Emigrant Trail",
-     "url": "https://places.fiddletowngazette.com/?place=the-mormon-emigrant-trail#/place/the-mormon-emigrant-trail"
-    },
-    {
      "slug": "marshall-gold-discovery-state-historic-park",
-     "name": "Marshall Gold Discovery SHP",
+     "name": "Marshall Gold Discovery State Historic Park",
      "url": "https://places.fiddletowngazette.com/?place=marshall-gold-discovery-state-historic-park#/place/marshall-gold-discovery-state-historic-park"
     }
    ]
@@ -93,9 +158,34 @@
    "date": "2026-12-06",
    "places": [
     {
+     "slug": "coloma",
+     "name": "Coloma",
+     "url": "https://places.fiddletowngazette.com/?place=coloma#/place/coloma"
+    },
+    {
      "slug": "marshall-gold-discovery-state-historic-park",
      "name": "Marshall Gold Discovery State Historic Park",
      "url": "https://places.fiddletowngazette.com/?place=marshall-gold-discovery-state-historic-park#/place/marshall-gold-discovery-state-historic-park"
+    },
+    {
+     "slug": "sutter-creek",
+     "name": "Sutter Creek",
+     "url": "https://places.fiddletowngazette.com/?place=sutter-creek#/place/sutter-creek"
+    },
+    {
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    },
+    {
+     "slug": "silver-lake",
+     "name": "Silver Lake",
+     "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
+    },
+    {
+     "slug": "jackson",
+     "name": "Jackson",
+     "url": "https://places.fiddletowngazette.com/?place=jackson#/place/jackson"
     }
    ]
   },
@@ -107,9 +197,24 @@
    "date": "2026-12-13",
    "places": [
     {
+     "slug": "coloma",
+     "name": "Coloma",
+     "url": "https://places.fiddletowngazette.com/?place=coloma#/place/coloma"
+    },
+    {
      "slug": "keystone-mine",
      "name": "Keystone Mine",
      "url": "https://places.fiddletowngazette.com/?place=keystone-mine#/place/keystone-mine"
+    },
+    {
+     "slug": "jackson",
+     "name": "Jackson",
+     "url": "https://places.fiddletowngazette.com/?place=jackson#/place/jackson"
+    },
+    {
+     "slug": "sutter-creek",
+     "name": "Sutter Creek",
+     "url": "https://places.fiddletowngazette.com/?place=sutter-creek#/place/sutter-creek"
     },
     {
      "slug": "knight-foundry",
