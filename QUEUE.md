@@ -38,7 +38,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Nov 29, 2026 | The Mormon Emigrant Trail | RELEASED Nov 29, 2026 — page restored from the stash at ~/workspace/projects/stories-stockpile/mormon-emigrant-trail/index.html (it was briefly published Nov 22, then pulled at Dave's direction the same morning, so Nov 29 is its first release) |
 | Dec 6, 2026 | Sutter's Fort | RELEASED Dec 6, 2026 |
 | Dec 13, 2026 | José María Amador | RELEASED Dec 13, 2026 |
-| Dec 20, 2026 | Cook's Station | READY (stockpiled at ~/workspace/projects/stories-stockpile/cook-s-station/) |
+| Dec 20, 2026 | Cook's Station | RELEASED Dec 20, 2026 |
 | Dec 27, 2026 | Ham's Station | READY (stockpiled at ~/workspace/projects/stories-stockpile/ham-s-station/) |
 | Jan 3, 2027 | The Oldest Vines | READY (stockpiled at ~/workspace/projects/stories-stockpile/oldest-vines/) |
 | Jan 10, 2027 | The Great Immigration (Italian & European influx) | READY (stockpiled at ~/workspace/projects/stories-stockpile/great-immigration/) |

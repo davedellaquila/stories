@@ -19,6 +19,7 @@ https://davedellaquila.github.io/stories/
   https://davedellaquila.github.io/stories/outline/
 
 ## Stories
+- **Cook's Station** (`cook-s-station/`) — December 2026. The cedar-shingled roadhouse at 5,000 feet on Highway 88 that has fed travelers since Charley Stedham's 1852 inn — through the 1863 Amador–Nevada Wagon Road toll era, Louis Cook's tenure, and into the automobile age; the last station still serving on the Carson Pass road. Published Dec 20, 2026.
 - **José María Amador** (`jose-maria-amador/`) — December 2026. Soldier, mayordomo, ranchero, gold miner: the Californio (1794–1883) whose surname is on a creek, a city, a valley, and Amador County itself — and who dug gold in the diggings of his own namesake county. Published Dec 13, 2026.
 - **Sutter's Fort** (`sutters-fort/`) — December 2026. John Sutter's New Helvetia: the adobe empire at the meeting of two rivers that every Sierra crossing aimed for, and the gold found at his own sawmill in Coloma that ruined him and built Sacramento. Published Dec 6, 2026.
 - **The Mormon Emigrant Trail** (`mormon-emigrant-trail/`) — November 2026. The Mormon Battalion veterans who cut the first wagon road over Carson Pass in the summer of 1848, and the Gold Rush that came pouring up it. Published Nov 29, 2026.

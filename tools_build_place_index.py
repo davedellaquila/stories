@@ -22,7 +22,7 @@ SCHEDULE = {
     "mormon-emigrant-trail": ("published", "2026-11-29"),
     "sutters-fort": ("published", "2026-12-06"),
     "jose-maria-amador": ("published", "2026-12-13"),
-    "cook-s-station": ("stockpiled", "2026-12-20"),
+    "cook-s-station": ("published", "2026-12-20"),
     "ham-s-station": ("stockpiled", "2026-12-27"),
     "oldest-vines": ("stockpiled", "2027-01-03"),
     "great-immigration": ("stockpiled", "2027-01-10"),
@@ -70,7 +70,7 @@ def main():
         })
     index = {
         "version": 1,
-        "updated": "2026-12-15",
+        "updated": "2026-12-20",
         "note": "One entry per story; 'places' lists the Places records the story links to (first substantive mention, linked on the story page). Only status=published stories should be surfaced on place detail pages.",
         "stories": stories,
     }
@@ -93,7 +93,7 @@ def main():
         for p in s["places"]:
             for slug in DUAL.get(p["slug"], [p["slug"]]):
                 by_place.setdefault(slug, []).append(entry)
-    derivative = {"generated": "2026-12-15", "places": by_place}
+    derivative = {"generated": "2026-12-20", "places": by_place}
     (REPO / "story-places.json").write_text(
         json.dumps(derivative, ensure_ascii=False, indent=1), encoding="utf-8")
     print("story-places.json:", {k: len(v) for k, v in sorted(by_place.items())})

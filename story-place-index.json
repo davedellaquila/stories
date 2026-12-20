@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-20",
  "note": "One entry per story; 'places' lists the Places records the story links to (first substantive mention, linked on the story page). Only status=published stories should be surfaced on place detail pages.",
  "stories": [
   {
@@ -227,9 +227,45 @@
    "story_slug": "cook-s-station",
    "title": "Cook's Station",
    "url": "https://stories.fiddletowngazette.com/cook-s-station/",
-   "status": "stockpiled",
+   "status": "published",
    "date": "2026-12-20",
-   "places": []
+   "places": [
+    {
+     "slug": "hams-station-cafe",
+     "name": "Ham's Station",
+     "url": "https://places.fiddletowngazette.com/?place=hams-station-cafe#/place/hams-station-cafe"
+    },
+    {
+     "slug": "cooks-station",
+     "name": "Cook's Station",
+     "url": "https://places.fiddletowngazette.com/?place=cooks-station#/place/cooks-station"
+    },
+    {
+     "slug": "silver-lake",
+     "name": "Silver Lake",
+     "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
+    },
+    {
+     "slug": "tragedy-spring",
+     "name": "Tragedy Spring",
+     "url": "https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring"
+    },
+    {
+     "slug": "kirkwood-inn-and-saloon",
+     "name": "Kirkwood's",
+     "url": "https://places.fiddletowngazette.com/?place=kirkwood-inn-and-saloon#/place/kirkwood-inn-and-saloon"
+    },
+    {
+     "slug": "the-mormon-emigrant-trail",
+     "name": "Mormon Emigrant Trail",
+     "url": "https://places.fiddletowngazette.com/?place=the-mormon-emigrant-trail#/place/the-mormon-emigrant-trail"
+    },
+    {
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    }
+   ]
   },
   {
    "story_slug": "ham-s-station",
