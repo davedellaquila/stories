@@ -16,7 +16,11 @@ Fiddletown Gazette.
    (https://places.fiddletowngazette.com/?place=<slug>#/place/<slug>) with
    tools_link_places.py — distinctive named places only (sites, businesses,
    landmarks, natural features), never bare town names or people, one link per
-   place per story. Then flip the story's status in tools_build_place_index.py's
+   place per story. NEVER put a Places link inside an interactive control (a
+   tab button, pill, or toggle): if a place's first mention falls inside a
+   tabbed/stepped widget, the tab itself stays plain and the link goes in the
+   panel content that appears when the tab is selected (Dave's ruling,
+   2026-12-20, on Cook's Station's road widget). Then flip the story's status in tools_build_place_index.py's
    SCHEDULE, rerun it, and commit story-place-index.json with the release: the
    index feeds the Stories section Events Buddy renders on each place's detail
    page (published stories only).
