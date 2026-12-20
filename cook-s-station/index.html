@@ -79,6 +79,8 @@
   .panel h4{margin:0 0 6px;font-size:22px;color:#fff}
   .panel .when{font-family:"Libre Franklin",sans-serif;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#e8b34a;margin:0 0 10px}
   .panel p{margin:0;font-size:17.5px}
+.panel .place-link{margin-top:12px}
+.panel .place-link a{color:#e8b34a;font-family:"Libre Franklin",sans-serif;font-weight:700;font-size:15px}
 
   figure.photo{margin:34px 0}
   figure.photo img{width:100%;border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/9;object-fit:cover}
@@ -178,8 +180,8 @@
     <div class="stops" role="tablist" aria-label="Stops east of Cook's Station">
       <button class="stop" role="tab" aria-selected="true" data-stop="0">Cook's Station</button>
       <button class="stop" role="tab" aria-selected="false" data-stop="1">Ham's Station</button>
-      <button class="stop" role="tab" aria-selected="false" data-stop="2"><a href="https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring">Tragedy Spring</a></button>
-      <button class="stop" role="tab" aria-selected="false" data-stop="3"><a href="https://places.fiddletowngazette.com/?place=kirkwood-inn-and-saloon#/place/kirkwood-inn-and-saloon">Kirkwood's</a></button>
+      <button class="stop" role="tab" aria-selected="false" data-stop="2">Tragedy Spring</button>
+      <button class="stop" role="tab" aria-selected="false" data-stop="3">Kirkwood's</button>
       <button class="stop" role="tab" aria-selected="false" data-stop="4">The Carson Spur</button>
       <button class="stop" role="tab" aria-selected="false" data-stop="5">Carson Pass</button>
       <button class="stop" role="tab" aria-selected="false" data-stop="6">Hope Valley</button>
@@ -188,6 +190,7 @@
       <p class="when" id="stopWhen">5,000 feet · Mile zero for this climb</p>
       <h4 id="stopTitle">Cook's Station</h4>
       <p id="stopText">The last easy stop before the road gets serious. Teams were watered and fed here, teamsters ate and slept, and freight wagons staged for the climb. Everything east of this clearing is uphill, exposed, and — in winter — genuinely dangerous, which is exactly why a reliable roof at 5,000 feet mattered.</p>
+        <p class="place-link" id="stopLinkWrap" hidden><a id="stopLink" href="#" target="_blank" rel="noopener"></a></p>
     </div>
   </div>
   </div>
@@ -319,8 +322,8 @@
   var stops=[
     {when:"5,000 feet · Mile zero for this climb",title:"Cook's Station",text:"The last easy stop before the road gets serious. Teams were watered and fed here, teamsters ate and slept, and freight wagons staged for the climb. Everything east of this clearing is uphill, exposed, and — in winter — genuinely dangerous, which is exactly why a reliable roof at 5,000 feet mattered."},
     {when:"6,000 feet · 3.3 miles east",title:"Ham's Station",text:"The other survivor. Begun as Smith's Hotel in 1863, run by Tulloch, Horsley & Co. in 1864, and named in the 1880s for A. C. Ham — a Kentucky-born miner turned hotelier who also owned the Modoc mine in the Pioneer district. Cook's and Ham's, a thousand feet and a short climb apart, bracketed the steepest pull on this stretch of the road."},
-    {when:"On the old emigrant road · East of Ham's",title:"Tragedy Spring",text:"A name from the emigrant era, older than the wagon road: a spring on the original Carson route where, tradition holds, members of a Mormon Battalion party were killed in 1848 and buried by their comrades. The wagon road passed close by — a reminder that the toll road was a business venture laid over a trail of graves."},
-    {when:"The high meadow · Station of 1864",title:"Kirkwood's",text:"Zack Kirkwood, a dairyman who summered his herd in the high meadow, built his inn and stage station here in 1864 as freight traffic boomed. The building famously ended up straddling county lines — barn in one county, bar in another. Louis Cook, down at Cook's Station, was road superintendent for the road west of this place."},
+    {when:"On the old emigrant road · East of Ham's",title:"Tragedy Spring",url:"https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring",linkLabel:"See Tragedy Spring in Places \u2192",text:"A name from the emigrant era, older than the wagon road: a spring on the original Carson route where, tradition holds, members of a Mormon Battalion party were killed in 1848 and buried by their comrades. The wagon road passed close by — a reminder that the toll road was a business venture laid over a trail of graves."},
+    {when:"The high meadow · Station of 1864",title:"Kirkwood's",url:"https://places.fiddletowngazette.com/?place=kirkwood-inn-and-saloon#/place/kirkwood-inn-and-saloon",linkLabel:"See Kirkwood's in Places \u2192",text:"Zack Kirkwood, a dairyman who summered his herd in the high meadow, built his inn and stage station here in 1864 as freight traffic boomed. The building famously ended up straddling county lines — barn in one county, bar in another. Louis Cook, down at Cook's Station, was road superintendent for the road west of this place."},
     {when:"The blasted shelf · Realignment of 1863",title:"The Carson Spur",text:"The engineering feat that justified the whole toll road: a shelf blasted through the rocky spur, replacing the old emigrant road's punishing loop around the Silver Lake basin, which climbed to 9,640 feet. The spur cut was re-blasted and widened to its modern form in 1960 — drivers still thread the same notch."},
     {when:"8,574 feet · The crest",title:"Carson Pass",text:"The summit Kit Carson guided Frémont over in the winter of 1844, and the crossing the whole road existed to serve. From the top, wagons dropped past Caples Lake's outlet country on one side and toward Hope Valley on the other — the Sierra crossed, Nevada in reach."},
     {when:"About 7,000 feet · The road's eastern end",title:"Hope Valley",text:"The broad, beautiful valley where the Amador and Nevada Wagon Road reached its eastern end in 1863 — then still part of Amador County, a year before Alpine County was formed. From here, travelers joined the older routes down to Carson Valley, Genoa, and the Comstock beyond."}
@@ -331,7 +334,7 @@
     btns.forEach(function(x){x.setAttribute('aria-selected','false');});
     b.setAttribute('aria-selected','true');
     var s=stops[+b.getAttribute('data-stop')];
-    when.textContent=s.when; title.textContent=s.title; text.textContent=s.text;
+    when.textContent=s.when; title.textContent=s.title; text.textContent=s.text; var lw=document.getElementById('stopLinkWrap'),lk=document.getElementById('stopLink'); if(s.url){lk.href=s.url; lk.textContent=s.linkLabel; lw.hidden=false;}else{lw.hidden=true;}
   });});
   var bar=document.getElementById('progress');
   function onScroll(){ var h=document.documentElement; var max=h.scrollHeight-h.clientHeight; bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%'; }
