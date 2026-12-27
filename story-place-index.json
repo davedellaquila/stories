@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "note": "One entry per story; 'places' lists the Places records the story links to (first substantive mention, linked on the story page). Only status=published stories should be surfaced on place detail pages.",
  "stories": [
   {
@@ -271,9 +271,35 @@
    "story_slug": "ham-s-station",
    "title": "Ham's Station: The Green House at 6,000 Feet",
    "url": "https://stories.fiddletowngazette.com/ham-s-station/",
-   "status": "stockpiled",
+   "status": "published",
    "date": "2026-12-27",
-   "places": []
+   "places": [
+    {
+     "slug": "silver-lake",
+     "name": "Silver Lake",
+     "url": "https://places.fiddletowngazette.com/?place=silver-lake#/place/silver-lake"
+    },
+    {
+     "slug": "hams-station-cafe",
+     "name": "Ham's Station",
+     "url": "https://places.fiddletowngazette.com/?place=hams-station-cafe#/place/hams-station-cafe"
+    },
+    {
+     "slug": "cooks-station",
+     "name": "Cook's Station",
+     "url": "https://places.fiddletowngazette.com/?place=cooks-station#/place/cooks-station"
+    },
+    {
+     "slug": "tragedy-spring",
+     "name": "Tragedy Spring",
+     "url": "https://places.fiddletowngazette.com/?place=tragedy-spring#/place/tragedy-spring"
+    },
+    {
+     "slug": "caples-lake",
+     "name": "Caples Lake",
+     "url": "https://places.fiddletowngazette.com/?place=caples-lake#/place/caples-lake"
+    }
+   ]
   },
   {
    "story_slug": "oldest-vines",

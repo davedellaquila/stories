@@ -43,7 +43,7 @@ Statuses: QUEUED (not built) · BUILDING · READY (stockpiled) · RELEASED (date
 | Dec 6, 2026 | Sutter's Fort | RELEASED Dec 6, 2026 |
 | Dec 13, 2026 | José María Amador | RELEASED Dec 13, 2026 |
 | Dec 20, 2026 | Cook's Station | RELEASED Dec 20, 2026 |
-| Dec 27, 2026 | Ham's Station | READY (stockpiled at ~/workspace/projects/stories-stockpile/ham-s-station/) |
+| Dec 27, 2026 | Ham's Station | RELEASED Dec 27, 2026 |
 | Jan 3, 2027 | The Oldest Vines | READY (stockpiled at ~/workspace/projects/stories-stockpile/oldest-vines/) |
 | Jan 10, 2027 | The Great Immigration (Italian & European influx) | READY (stockpiled at ~/workspace/projects/stories-stockpile/great-immigration/) |
 | Jan 17, 2027 | The Donner Party | READY (stockpiled at ~/workspace/projects/stories-stockpile/donner-party/) |
